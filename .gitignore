@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+*.egg-info/
+
+# Data — do NOT upload dataset to GitHub
+data/
+
+# Model checkpoints — too large for GitHub
+checkpoints/
+
+# Results (optional)
+results/
+results_masks/
+
+# Ignore MMSegmentation full source directory
+mmseg/
+mmsegmentation.egg-info/
+
+# OS / IDE files
+.idea/
+.DS_Store
+
+# WSL / Linux junk files
+*.swp
+*.swo
+
+# Ignore full MMSeg configs directory
+configs/
